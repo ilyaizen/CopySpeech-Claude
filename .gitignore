@@ -1,0 +1,4 @@
+# Engine-written type output: the tsconfig base and the claude-code type packages.
+.claude-plugin/types/
+
+node_modules/
