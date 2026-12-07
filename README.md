@@ -1,4 +1,4 @@
-# CopySpeech for Claude Code
+# CopySpeech-Claude
 
 Reads Claude's replies aloud through the running CopySpeech app. It shows play buttons on every reply and marks the spoken word in a captions pane. It works in the Claude desktop app and in the terminal.
 
@@ -9,16 +9,16 @@ Requires CopySpeech v0.2.16 or later, running (its local control server listens 
 At the prompt of a terminal session:
 
 ```
-/plugin install copyspeech --marketplace ilyaizen/copyspeech-claude
+/plugin install copyspeech --marketplace ilyaizen/CopySpeech-Claude
 ```
 
 From a shell:
 
 ```
-claude plugin install copyspeech --marketplace ilyaizen/copyspeech-claude
+claude plugin install copyspeech --marketplace ilyaizen/CopySpeech-Claude
 ```
 
-In the desktop app, where `/plugin` does not run: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `ilyaizen/copyspeech-claude`, then **Add plugin**.
+In the desktop app, where `/plugin` does not run: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `ilyaizen/CopySpeech-Claude`, then **Add plugin**.
 
 ## Play a reply
 
